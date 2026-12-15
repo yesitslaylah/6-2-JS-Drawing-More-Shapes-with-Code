@@ -14,8 +14,11 @@ void draw(){
   ellipse(200, 300, 150, 150);
   ellipse(200, 200, 100, 100);
   ellipse(200, 120, 75, 75);
-  
-
+  rect(175,62,50,20);
+  rect(160,80,80,10);
+  // unibrow
+  line(110,120,180,150)
+  line(110,120,190,190)
 }
 
 //🟡Extra FUN Features Ms. Hall Added
@@ -23,7 +26,7 @@ void draw(){
 
 var fillR = 255;
 var fillG = 0;
-var fillB = 255;
+var fillB = 2;
 
 //🟡Mouse Pressed Procedue - Runs When Mouse is Pressed on Canvas
 void mousePressed(){
